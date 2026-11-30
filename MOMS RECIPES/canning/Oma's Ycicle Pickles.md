@@ -1,7 +1,7 @@
-# Oma's Ycicle Pickles
+# Oma's Icicle Pickles
 
 #### Nell Hovestad (my oma) recipe from 1958 
-#### Yeild: 16 lbs
+#### Yield: 16 lbs
 
 ## Ingredients
 - 11 Qt. basket of gherkin cucumbers - cut lengthwise
